@@ -1,0 +1,7 @@
+﻿Transfer pricing rules require that transactions between associated enterprises are priced in accordance with the arm's length principle.
+
+A taxpayer should maintain documentation supporting the transfer pricing method, functional analysis, comparability analysis, and allocation of risks and returns.
+
+Intra-group service charges should generally be supported by evidence that services were actually rendered and that the recipient received a benefit.
+
+Transfer pricing positions may create tax audit risk where margins, royalties, management fees, or financing arrangements are not aligned with value creation.

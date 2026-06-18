@@ -1,0 +1,7 @@
+﻿Pillar Two introduces a global minimum tax framework intended to ensure that large multinational groups are subject to a minimum effective tax rate of 15 percent in each relevant jurisdiction.
+
+The rules generally apply to multinational enterprise groups meeting a consolidated revenue threshold of EUR 750 million.
+
+A jurisdictional effective tax rate below 15 percent may give rise to top-up tax, subject to detailed adjustments, substance-based exclusions, safe harbours, and local implementation rules.
+
+Tax accounting teams may need to monitor deferred tax positions, covered taxes, permanent differences, and jurisdictional blending effects when assessing Pillar Two exposure.
